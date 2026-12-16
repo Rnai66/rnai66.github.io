@@ -26,7 +26,7 @@
     var lb = document.querySelector('.lightbox');
     if (lb) {
       var big = lb.querySelector('img');
-      document.querySelectorAll('.gallery figure').forEach(function (f) {
+      document.querySelectorAll('.gallery figure, .shots figure').forEach(function (f) {
         f.addEventListener('click', function () { var i = f.querySelector('img'); big.src = i.src; big.alt = i.alt; lb.classList.add('open'); });
       });
       lb.addEventListener('click', function () { lb.classList.remove('open'); });
