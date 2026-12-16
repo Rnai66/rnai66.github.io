@@ -134,3 +134,8 @@ footer a:hover{text-decoration:underline}
 footer ul{list-style:none;padding:0;margin:0}
 footer li{margin:6px 0}
 footer .legal{border-top:1px solid #3e2a1a;margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:#a8957c;font-size:.85rem}
+.beta{margin:12px 0 0;font-size:.92rem}
+.beta a{color:#f7c948;text-decoration:none;font-weight:600}
+.beta a:hover{text-decoration:underline}
+.cta .beta a{color:#fff}
+@media (max-width:860px){.cta .beta{text-align:center}}
