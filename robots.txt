@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rnai66.github.io/sitemap.xml
